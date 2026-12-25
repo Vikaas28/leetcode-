@@ -23,9 +23,9 @@ class Solution:
         dfs(root,[])
         ans=res[0]
         for i in range(1,len(res)):
-            if res[i]<ans:
-                ans=res[i]
-            #ans=max(ans,res[i])
+            # if res[i]<ans:
+            #     ans=res[i]
+            ans=min(ans,res[i])
         return ans            
 
         
